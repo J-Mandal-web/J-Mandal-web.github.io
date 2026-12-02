@@ -5,12 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jyoti Mandal · Photonics Researcher</title>
   <meta name="description" content="Personal page of Jyoti Mandal, PhD student in photonics at IIT Roorkee.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <a class="name" href="#top">Jyoti Mandal</a>
-    <nav>
+  <header class="bar">
+    <div class="bar-links">
+      <a class="icon" href="#contact" aria-label="Contact">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg>
+      </a>
+    </div>
+    <a class="mark" href="#top" aria-label="Home">JM</a>
+    <nav aria-label="Main">
       <a href="#research">Research</a>
       <a href="#publications">Publications</a>
       <a href="#contact">Contact</a>
@@ -18,19 +26,30 @@
   </header>
 
   <main id="top">
+    <h1 class="name">Jyoti Mandal</h1>
+
+    <ul class="band">
+      <li>Third-year PhD researcher</li>
+      <li>IIT Roorkee</li>
+      <li>Nanophotonics and topological photonics</li>
+    </ul>
+
     <section class="intro">
-      <h1>Nanophotonics and light–matter interaction</h1>
-      <p>I am a third-year PhD student at the Centre for Photonics and Quantum Communication Technology, Indian Institute of Technology Roorkee. My advisor is Prof. Anjani Kumar Tiwari.</p>
-      <p class="links">
-        <a href="files/cv.pdf">CV (PDF)</a>
-      </p>
+      <figure class="portrait">
+        <span class="initials" aria-hidden="true">JM</span>
+        <img src="images/photo.jpg" alt="Portrait of Jyoti Mandal" onerror="this.remove()">
+      </figure>
+      <div class="intro-text">
+        <h2>Welcome</h2>
+        <p>I am a third-year PhD student at the Centre for Photonics and Quantum Communication Technology, Indian Institute of Technology Roorkee, working under Prof. Anjani Kumar Tiwari.</p>
+        <p>I study how light interacts with structured matter at small scales. My work centres on nanophotonics, topological photonics, and random lasers, and I am also interested in actuators and soft robotics.</p>
+        <p><a class="button" href="files/cv.pdf">Download CV</a></p>
+      </div>
     </section>
 
-    <section id="research">
-      <h2>Research</h2>
-      <p>I study how light interacts with structured matter at small scales. My work centres on nanophotonics, topological photonics, and random lasers, and I am also interested in actuators and soft robotics.</p>
-      <p>Research interests:</p>
-      <ul>
+    <section id="research" class="block">
+      <h2>Research interests</h2>
+      <ul class="interests">
         <li>Nanophotonics</li>
         <li>Topological photonics</li>
         <li>Light–matter interaction</li>
@@ -39,7 +58,7 @@
       </ul>
     </section>
 
-    <section id="publications">
+    <section id="publications" class="block">
       <h2>Publications</h2>
       <ol class="pubs" reversed>
         <li>
@@ -51,7 +70,7 @@
       </ol>
     </section>
 
-    <section id="contact">
+    <section id="contact" class="block">
       <h2>Contact</h2>
       <p>jyoti_m [at] cpqct.iitr.ac.in<br>Department of Physics, Indian Institute of Technology Roorkee</p>
     </section>
