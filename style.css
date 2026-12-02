@@ -124,3 +124,6 @@ footer { max-width: var(--wide); margin: 4.5rem auto 2.5rem; padding: 0 2rem; co
   .entry { grid-template-columns: 1fr; gap: .15rem; }
   .block, .intro, footer { padding-left: 1.25rem; padding-right: 1.25rem; }
 }
+@media (min-width: 721px) {
+  .bar { max-width: none; width: 100%; margin: 0; padding: 1.1rem 2.5rem; }
+}
